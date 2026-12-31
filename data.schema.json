@@ -1,0 +1,224 @@
+{
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "title": "Techcard Data",
+    "description": "",
+    "type": "array",
+    "items": {
+        "type": "object",
+        "description": "",
+        "properties": {
+            "school": {
+                "type": "integer",
+                "description": "Номер школы"
+            },
+            "student": {
+                "type": "object",
+                "description": "Студент-практикант",
+                "properties": {
+                    "lastname": {
+                        "type": "string",
+                        "description": "Фамилия"
+                    },
+                    "name": {
+                        "type": "string",
+                        "description": "Имя"
+                    },
+                    "patron": {
+                        "type": "string",
+                        "description": "Отчество"
+                    }
+                },
+                "required": [
+                    "lastname",
+                    "name",
+                    "patron"
+                ],
+                "additionalProperties": false
+            },
+            "teacher": {
+                "type": "object",
+                "description": "Руководитель от школы",
+                "properties": {
+                    "lastname": {
+                        "type": "string",
+                        "description": "Фамилия"
+                    },
+                    "name": {
+                        "type": "string",
+                        "description": "Имя"
+                    },
+                    "patron": {
+                        "type": "string",
+                        "description": "Отчество"
+                    }
+                },
+                "required": [
+                    "lastname",
+                    "name",
+                    "patron"
+                ],
+                "additionalProperties": false
+            },
+            "meth": {
+                "type": "object",
+                "description": "Руководитель от университета",
+                "properties": {
+                    "lastname": {
+                        "type": "string",
+                        "description": "Фамилия"
+                    },
+                    "name": {
+                        "type": "string",
+                        "description": "Имя"
+                    },
+                    "patron": {
+                        "type": "string",
+                        "description": "Отчество"
+                    }
+                },
+                "required": [
+                    "lastname",
+                    "name",
+                    "patron"
+                ],
+                "additionalProperties": false
+            },
+            "date": {
+                "type": "string",
+                "description": "Дата проведения урока"
+            },
+            "time": {
+                "type": "string",
+                "description": "Время начала и окончания урока. Пример: 14:00-14:40"
+            },
+            "room": {
+                "type": "integer",
+                "description": "Номер кабинета"
+            },
+            "umk": {
+                "type": "string",
+                "description": "Учебник, по которому будет проводиться занятие"
+            },
+            "topic": {
+                "type": "string",
+                "description": "Тема занятия"
+            },
+            "type": {
+                "type": "string",
+                "description": "Тип урока"
+            },
+            "goal": {
+                "type": "string",
+                "description": "Общая коммуникативная цель урока"
+            },
+            "res": {
+                "type": "object",
+                "description": "",
+                "properties": {
+                    "langComp": {
+                        "type": "string",
+                        "description": "Языковая компетенция"
+                    },
+                    "speechComp": {
+                        "type": "string",
+                        "description": "Речевая компетенция"
+                    },
+                    "socComp": {
+                        "type": "string",
+                        "description": "Социокультурная компетенция"
+                    },
+                    "educComp": {
+                        "type": "string",
+                        "description": "Учебно-познавательная компетенция и познавательные УУД"
+                    },
+                    "regUUD": {
+                        "type": "string",
+                        "description": "Регулятивные УУД"
+                    },
+                    "socUUD": {
+                        "type": "string",
+                        "description": "Социально-коммуникативные УУД"
+                    },
+                    "persUUD": {
+                        "type": "string",
+                        "description": "Личностные УУД"
+                    }
+                },
+                "required": [
+                    "langComp",
+                    "speechComp",
+                    "socComp",
+                    "educComp",
+                    "regUUD",
+                    "socUUD",
+                    "persUUD"
+                ],
+                "additionalProperties": false
+            },
+            "tasks": {
+                "type": "array",
+                "description": "",
+                "items": {
+                    "type": "object",
+                    "description": "",
+                    "properties": {
+                        "duration": {
+                            "type": "string",
+                            "description": "Длительность этапа"
+                        },
+                        "stage": {
+                            "type": "string",
+                            "description": "Этап и конкр. задача"
+                        },
+                        "tActions": {
+                            "type": "string",
+                            "description": "Действия учителя, инструкция для учащихся"
+                        },
+                        "taskSpec": {
+                            "type": "string",
+                            "description": "Содержание задания"
+                        },
+                        "workMode": {
+                            "type": "string",
+                            "description": "Режим работы"
+                        },
+                        "sActions": {
+                            "type": "string",
+                            "description": "Действия учащихся"
+                        },
+                        "accessories": {
+                            "type": "string",
+                            "description": "Используемые средства"
+                        }
+                    },
+                    "required": [
+                        "duration",
+                        "stage",
+                        "tActions",
+                        "taskSpec",
+                        "workMode",
+                        "sActions",
+                        "accessories"
+                    ],
+                    "additionalProperties": false
+                }
+            }
+        },
+        "required": [
+            "school",
+            "student",
+            "teacher",
+            "meth",
+            "date",
+            "time",
+            "room",
+            "umk",
+            "topic",
+            "type",
+            "goal",
+            "res",
+            "tasks"
+        ],
+        "additionalProperties": false
+    }
+}

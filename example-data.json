@@ -1,0 +1,56 @@
+[
+    {
+        "school": 0,
+        "student": {
+            "lastname": "",
+            "name": "",
+            "patron": ""
+        },
+        "teacher": {
+            "lastname": "",
+            "name": "",
+            "patron": ""
+        },
+        "meth": {
+            "lastname": "",
+            "name": "",
+            "patron": ""
+        },
+        "date": "",
+        "time": "",
+        "room": 0,
+        "umk": "Английский язык. IV класс.",
+        "topic": "Traveling",
+        "type": "Комбинированный урок",
+        "goal": "The students can speak about places they visited in the past",
+        "res": {
+            "langComp": "Знать лексику по теме Traveling",
+            "speechComp": "Уметь рассказать о месте, которое посетил в прошлом",
+            "socComp": "Уметь распросить зарубежного друга",
+            "educComp": "Уметь самостаятельно искать и выделять необходимую информацию",
+            "regUUD": "Уметь ставить личностно-значимые цели",
+            "socUUD": "Уметь эффективно работать в паре и группе",
+            "persUUD": "Понимать значимость данной темы для развития своей личности"
+        },
+        "tasks": [
+            {
+                "duration": "2 мин",
+                "stage": "I. Организационный этап",
+                "tActions": "Good afternoon boys and girls! I'm glad to see you. ...",
+                "taskSpec": "",
+                "workMode": "Групповая форма работы",
+                "sActions": "Отвечают на вопросы",
+                "accessories": ""
+            },
+            {
+                "duration": "2 мин",
+                "stage": "Активное целеполагание",
+                "tActions": "Let's start our lesson now. Look at the greenboard (screen). ...",
+                "taskSpec": "",
+                "workMode": "Фронтальная форма работы",
+                "sActions": "Ученики пытаются догадаться о цели урока. ...",
+                "accessories": "Фотографии разных людей на отдыхе. ..."
+            }
+        ]
+    }
+]
